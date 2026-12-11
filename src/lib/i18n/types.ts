@@ -15,6 +15,7 @@ export type ProjectLink = { label: string; href: string };
 export type Project = {
   id: string;
   flagship?: boolean;
+  caseStudySlug?: string;
   browserUrl: string;
   previewClass: string;
   mockup: "fidapp" | "erd" | "pos" | "video" | "geo" | "table-bi" | "table-gestipro" | "optigest" | "gpsi";
@@ -25,6 +26,19 @@ export type Project = {
   tags: string[];
   links?: ProjectLink[];
   note?: string;
+};
+
+export type CaseStudy = {
+  slug: string;
+  title: string;
+  problem: string;
+  contribution: string;
+  need: string;
+  decision: string;
+  result: string;
+  skills: string[];
+  links: ProjectLink[];
+  illustration: string;
 };
 
 export type ExperienceItem = {
@@ -62,6 +76,7 @@ export type Content = {
   nav: NavItem[];
   skillsModules: SkillModule[];
   projects: Project[];
+  caseStudies: CaseStudy[];
   experience: ExperienceItem[];
   education: EducationItem[];
   certifications: string[];
@@ -73,34 +88,17 @@ export type Content = {
       openMenu: string;
     };
     home: {
-      eyebrow: string;
-      h1Before: string;
-      h1Highlight: string;
-      h1After: string;
-      h1Line2: string;
-      h1Line3: string;
+      name: string;
+      title: string;
+      domains: string;
       lead: string;
       ctaProjects: string;
-      ctaAbout: string;
-      schematic: {
-        ariaLabel: string;
-        coordClient: string;
-        coordBi: string;
-        client: string;
-        clientSub1: string;
-        clientSub2: string;
-        api: string;
-        apiSub1: string;
-        apiSub2: string;
-        apiSub3: string;
-        db: string;
-        dbSub1: string;
-        dbSub2: string;
-        bi: string;
-        biSub1: string;
-        biSub2: string;
-      };
-  },
+      ctaCv: string;
+      featuredTitle: string;
+      problemLabel: string;
+      contributionLabel: string;
+      caseCta: string;
+    };
     about: {
       pageTag: string;
       h1: string;
@@ -144,10 +142,21 @@ export type Content = {
       pageTag: string;
       h1: string;
       lead: string;
+      caseCta: string;
     };
     experience: {
       pageTag: string;
       h1: string;
+      educationTitle: string;
+    };
+    caseStudy: {
+      back: string;
+      need: string;
+      contribution: string;
+      decision: string;
+      result: string;
+      skills: string;
+      links: string;
     };
     education: {
       pageTag: string;

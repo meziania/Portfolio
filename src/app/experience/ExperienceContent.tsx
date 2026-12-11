@@ -4,8 +4,8 @@ import Reveal from "@/components/Reveal";
 import { useContent } from "@/lib/i18n/LanguageProvider";
 
 export default function ExperienceContent() {
-  const { experience, ui } = useContent();
-  const { experience: exp } = ui;
+  const { experience, education, certifications, ui } = useContent();
+  const { experience: exp, education: edu } = ui;
 
   return (
     <div className="page-wrap">
@@ -27,6 +27,27 @@ export default function ExperienceContent() {
           </Reveal>
         ))}
       </div>
+
+      <h2 className="section-title">{exp.educationTitle}</h2>
+      <div className="edu-grid">
+        {education.map((item) => (
+          <Reveal key={item.title} className="edu-card">
+            <span className="tl-date mono">{item.date}</span>
+            <h3>{item.title}</h3>
+            <span className="tl-org">{item.org}</span>
+            <p>{item.desc}</p>
+          </Reveal>
+        ))}
+      </div>
+
+      <Reveal className="cert-box">
+        <h3 className="mono">{edu.certTitle}</h3>
+        <div className="tag-list">
+          {certifications.map((cert) => (
+            <span className="tag" key={cert}>{cert}</span>
+          ))}
+        </div>
+      </Reveal>
     </div>
   );
 }

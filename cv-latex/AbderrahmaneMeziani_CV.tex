@@ -1,8 +1,8 @@
 % ============================================================
-%  Abderrahmane MEZIANI — CV (Enhancv-inspired ATS layout)
-%  Compile with: pdflatex (or upload the whole cv-latex/ folder to
-%  Overleaf as a project, "pdfLaTeX" compiler)
-%  IMPORTANT: keep photo.png in the SAME folder as this .tex file.
+%  Abderrahmane MEZIANI — CV (mise en page ATS inspirée d'Enhancv)
+%  Compiler avec : pdflatex (ou uploader tout le dossier cv-latex/
+%  sur Overleaf en tant que projet, compilateur "pdfLaTeX")
+%  IMPORTANT : garder photo.png dans le MÊME dossier que ce .tex
 % ============================================================
 \documentclass[10pt,a4paper]{article}
 
@@ -118,14 +118,14 @@
 \noindent
 \begin{minipage}[c]{0.78\textwidth}
   {\fontsize{24}{28}\selectfont\bfseries\color{ink} ABDERRAHMANE MEZIANI}\\[2pt]
-  {\large\bfseries\color{accent} Software Engineer \textbar\ Full-Stack \& Data Engineering}\\[6pt]
+  {\large\bfseries\color{accent} Ingénieur Logiciel \textbar\ Full-Stack \& Data Engineering}\\[6pt]
   {\footnotesize\color{subtext}
     \textcolor{accent}{\faPhone}\ +212\,6\,99\,25\,42\,47 \quad
     \textcolor{accent}{\faEnvelope}\ \href{mailto:a.meziani.dev@gmail.com}{\textcolor{subtext}{a.meziani.dev@gmail.com}}\\[2pt]
     \textcolor{accent}{\faGlobe}\ \href{https://portfolio-nine-lime-dre0zfu2cv.vercel.app/}{\textcolor{subtext}{portfolio-nine-lime-dre0zfu2cv.vercel.app}} \quad
     \textcolor{accent}{\faGithub}\ \href{https://github.com/meziania}{\textcolor{subtext}{github.com/meziania}}\\[2pt]
     \textcolor{accent}{\faLinkedinIn}\ \href{https://www.linkedin.com/in/abderrahmane-meziani-929b8a26b/}{\textcolor{subtext}{linkedin.com/in/abderrahmane-meziani}} \quad
-    \textcolor{accent}{\faMapMarkerAlt}\ Casablanca, Morocco
+    \textcolor{accent}{\faMapMarkerAlt}\ Casablanca, Maroc
   }
 \end{minipage}%
 \hfill
@@ -146,99 +146,94 @@
 \begin{paracol}{2}
 
 % ---------- LEFT COLUMN ----------
-\sectiontitle{Experience}
+\sectiontitle{Expérience}
 
-\job{Data Engineering, BI \& ERP/CRM Intern}{Food Group Trading}{Jul. 2026 -- Present}{Casablanca-Settat, Morocco \textbar\ On-site}
+\job{Stagiaire Data Engineering, BI \& ERP/CRM}{Food Group Trading}{Juil. 2026 -- 31 août 2026}{Casablanca-Settat, Maroc \textbar\ Sur site}
 \resumeItems{
-  \item Reverse-engineered and documented 77 ERP/CRM tables, enabling automated ETL pipelines (n8n) and Power BI dashboards with DAX-based reporting.
-  \item Built and maintained a data warehouse for business-intelligence reporting; modeled ERP/CRM data in Dynamics 365 Business Central using AL.
+  \item Rétro-ingénierie et documentation de 77 tables ERP/CRM, permettant la mise en place de pipelines ETL automatisés (n8n) et de tableaux de bord Power BI avec reporting basé sur DAX.
+  \item Conception et maintenance d'un data warehouse pour le reporting décisionnel ; modélisation des données ERP/CRM dans Dynamics 365 Business Central avec AL.
 }
 
-\job{Software Engineer (Freelance)}{2R Parts Auto Accessoires}{Oct. 2025 -- Nov. 2025}{Casablanca-Settat, Morocco \textbar\ Remote}
+\job{Stagiaire Ingénieur Logiciel}{JobGate}{Juil. 2025 -- Sep. 2025}{Ben Guerir, Maroc \textbar\ Hybride}
 \resumeItems{
-  \item Built a desktop management application from scratch: POS, stock, and customer credit management.
-  \item Automated PDF invoicing, financial reporting, and scheduled backups.
+  \item Développement de fonctionnalités backend (Django/DRF) pour une plateforme de recrutement intégrant un studio d'entretien vidéo (WebRTC).
+  \item Mise en place de l'authentification multi-fournisseurs, de la gestion des offres/candidatures et du traitement asynchrone des tâches (Celery/Redis).
 }
 
-\job{Software Engineering Intern}{JobGate}{Jul. 2025 -- Sep. 2025}{Ben Guerir, Morocco \textbar\ Hybrid}
+\job{Formateur Informatique}{École privée}{Sep. 2023 -- Juin 2024}{Casablanca-Settat, Maroc \textbar\ Sur site}
 \resumeItems{
-  \item Developed backend features (Django/DRF) for a recruitment platform with an integrated video-interview studio (WebRTC).
-  \item Implemented multi-provider authentication, job/application management, and async task processing (Celery/Redis).
+  \item Conception et animation de formations informatiques pratiques ; supervision d'ateliers et évaluation des apprenants.
 }
 
-\job{IT Trainer}{Private School}{Sep. 2023 -- Jun. 2024}{Casablanca-Settat, Morocco \textbar\ On-site}
+\job{Stagiaire Ingénieur Logiciel}{DL Software Maroc}{Avr. 2022 -- Juil. 2022}{Agadir / Rabat-Salé-Kénitra \textbar\ Hybride}
 \resumeItems{
-  \item Designed and delivered hands-on IT training programs; supervised workshops and evaluated learners.
+  \item Correction de bugs et amélioration des interfaces ; développement de fonctionnalités en Java et PHP.
+  \item Conception, optimisation et maintenance de bases de données relationnelles (MySQL).
 }
 
-\job{Software Engineering Intern}{DL Software Maroc}{Apr. 2022 -- Jul. 2022}{Agadir / Rabat-Salé-Kénitra \textbar\ Hybrid}
-\resumeItems{
-  \item Fixed bugs and improved interfaces; developed features in Java and PHP.
-  \item Designed, optimized, and maintained relational databases (MySQL).
-}
-
-\sectiontitle{Projects}
+\sectiontitle{Projets}
 
 \needspace{10\baselineskip}
-\project{FidApp --- Production Digital Loyalty SaaS}{4 deployed applications}
+\project{FidApp --- SaaS de Fidélité Digitale en Production}{4 applications déployées}
 \resumeItems{
-  \item Full-stack SaaS loyalty platform (QR check-ins, no app download). Monorepo: client PWA, merchant dashboard, admin panel, REST API.
-  \item Anti-fraud rotating QR codes, phone-number authentication. \tech{React, Node.js, Express, PostgreSQL, Prisma, JWT, PWA.}
+  \item Plateforme SaaS de fidélité full-stack (check-in par QR code, sans téléchargement d'application). Monorepo : PWA client, tableau de bord commerçant, panneau admin, API REST.
+  \item QR codes rotatifs anti-fraude, authentification par numéro de téléphone. \tech{React, Node.js, Express, PostgreSQL, Prisma, JWT, PWA.}
 }
 
 \needspace{8\baselineskip}
-\project{Moqawil / SOAITRAV --- Desktop ERP for Construction}{Desktop ERP}
+\project{Moqawil / SOAITRAV --- ERP Desktop pour le BTP}{ERP Desktop}
 \resumeItems{
-  \item Management app for a BTP company (quotes, invoices, delivery notes, clients, stock, dashboard) with A4 PDF generation and digital stamp/signature.
-  \item Auto-updates via GitHub Releases, Windows packaging (electron-builder/NSIS), monorepo (npm workspaces). \tech{React, TypeScript, Electron, Node.js/Express, Prisma, SQLite.}
+  \item Application de gestion pour une entreprise du BTP (devis, factures, bons de livraison, clients, stock, tableau de bord) avec génération de PDF A4 et signature/cachet numérique.
+  \item Mises à jour automatiques via GitHub Releases, packaging Windows (electron-builder/NSIS), monorepo (npm workspaces). \tech{React, TypeScript, Electron, Node.js/Express, Prisma, SQLite.}
 }
 
-\project{Opportunities Scanner --- Freelance Client Discovery}{Personal project}
+\project{Opportunities Scanner --- Prospection Clients Freelance}{Projet personnel}
 \resumeItems{
-  \item Automates IT client discovery: centralizes job listings, computes match scores, generates tailored outreach messages with contact tracking.
-  \item Event-driven architecture (REST API, async workers, RabbitMQ, PostgreSQL). \tech{Next.js, NestJS, TypeScript, PostgreSQL, Prisma, RabbitMQ.}
+  \item Automatise la prospection de clients IT : centralise les offres, calcule des scores de correspondance, génère des messages de prospection personnalisés avec suivi des contacts.
+  \item Architecture événementielle (API REST, workers asynchrones, RabbitMQ, PostgreSQL). \tech{Next.js, NestJS, TypeScript, PostgreSQL, Prisma, RabbitMQ.}
 }
 
-\project{TimeTrack Pro --- HR Attendance \& Leave Management}{Graduation project (PFE)}
+\project{TimeTrack Pro --- Gestion des Présences \& Congés RH}{Projet de fin d'études (PFE)}
 \resumeItems{
-  \item B2B SaaS for employee check-in via GPS geofencing and dynamic QR codes, with HR analytics dashboards. \tech{Next.js, React, TypeScript, Firebase/Firestore.}
+  \item SaaS B2B de pointage employés via géorepérage GPS et QR codes dynamiques, avec tableaux de bord analytiques RH. \tech{Next.js, React, TypeScript, Firebase/Firestore.}
 }
 
-\project{Management Application --- Auto Parts Distributor}{Delivered \& in production}
+\project{Application de Gestion --- 2R Parts Auto Accessoires}{Freelance \textbar\ Livré \& en production}
 \resumeItems{
-  \item Desktop app: POS, stock, supplier and customer credit management, PDF invoicing. \tech{Python, PyQt5, SQLite, SQLAlchemy, ReportLab.}
+  \item Développement d'une application de gestion desktop de A à Z : caisse (POS), gestion des stocks et des crédits fournisseurs/clients.
+  \item Automatisation de la facturation PDF, des rapports financiers et des sauvegardes planifiées. \tech{Python, PyQt5, SQLite, SQLAlchemy, ReportLab.}
 }
 
 % ---------- RIGHT COLUMN ----------
 \switchcolumn
 
-\sectiontitle{Education}
+\sectiontitle{Formation}
 
-\edu{Engineering Degree, Software Engineering (IIR)}{EMSI, Casablanca}{2023 -- 2027 (expected)}{%
+\edu{Diplôme d'Ingénieur, Génie Logiciel (IIR)}{EMSI, Casablanca}{2023 -- en cours}{%
   \resumeItems{
-    \item Information Systems \& Networks Engineering
-    \item Databases \& data warehousing, BI, application security
+    \item Ingénierie des Systèmes d'Information et Réseaux
+    \item Bases de données \& data warehousing, BI, sécurité applicative
   }
 }
 
-\edu{Specialized Technician, Full-Stack Development}{OFPPT ISTA NTIC2, Casablanca}{2020 -- 2022}{%
+\edu{Technicien Spécialisé, Développement Full-Stack}{OFPPT ISTA NTIC2, Casablanca}{2020 -- 2022}{%
   \resumeItems{
-    \item Front-end, back-end, database design
+    \item Front-end, back-end, conception de bases de données
   }
 }
 
-\sectiontitle{Skills}
+\sectiontitle{Compétences}
 
-{\bfseries\small\color{accent} Technical}\\[3pt]
-\skillCat{Full-Stack Development}{React, Next.js, TypeScript, Node.js, NestJS, Django, PostgreSQL}
+{\bfseries\small\color{accent} Techniques}\\[3pt]
+\skillCat{Développement Full-Stack}{React, Next.js, TypeScript, Node.js, NestJS, Django, PostgreSQL}
 \skillCat{Backend \& Frameworks}{Java, Spring Boot, C\#, ASP.NET}
 \skillCat{Data Engineering \& BI}{SQL Server, Power BI (DAX), Tableau, SSIS, n8n, ETL/ELT, Python}
-\skillCat{ERP/CRM Systems}{Microsoft Dynamics 365 Business Central (AL)}
+\skillCat{Systèmes ERP/CRM}{Microsoft Dynamics 365 Business Central (AL)}
 
 \vspace{2pt}
-{\bfseries\small\color{accent} Functional}\\[3pt]
-\funcSkill{Systems \& Requirements}{End-to-end information systems, ERP/CRM reverse-engineering, technical documentation}
-\funcSkill{Delivery \& Collaboration}{Certified Scrum Master, freelance client delivery, agile project management}
+{\bfseries\small\color{accent} Fonctionnelles}\\[3pt]
+\funcSkill{Systèmes \& Exigences}{Systèmes d'information de bout en bout, rétro-ingénierie ERP/CRM, documentation technique}
+\funcSkill{Livraison \& Collaboration}{Certified Scrum Master, livraison client freelance, gestion de projet agile}
 
 \sectiontitle{Certifications}
 \cert{Certified Scrum Master}{CertiProf (2024)}
@@ -248,10 +243,10 @@
 \cert{ALX Professional Foundation}{ALX Africa}
 \cert{Soft Skills}{ALX Africa (2024)}
 
-\sectiontitle{Languages}
-\langitem{Arabic}{Native}{5}
-\langitem{French}{Fluent}{4}
-\langitem{English}{Professional}{4}
+\sectiontitle{Langues}
+\langitem{Arabe}{Langue maternelle}{5}
+\langitem{Français}{Courant}{4}
+\langitem{Anglais}{Professionnel}{4}
 
 \end{paracol}
 

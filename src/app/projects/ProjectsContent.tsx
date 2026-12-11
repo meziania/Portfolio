@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import Reveal from "@/components/Reveal";
 import ProjectMockup from "@/components/ProjectMockup";
 import { useContent } from "@/lib/i18n/LanguageProvider";
@@ -41,6 +42,11 @@ export default function ProjectsContent() {
                   <span className="tag" key={t}>{t}</span>
                 ))}
               </div>
+              {proj.caseStudySlug && (
+                <div className="project-links">
+                  <Link href={`/projects/${proj.caseStudySlug}`}>{p.caseCta} →</Link>
+                </div>
+              )}
               {proj.links && (
                 <div className="project-links">
                   {proj.links.map((l) => (
